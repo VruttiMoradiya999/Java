@@ -18,5 +18,6 @@ public class basicArrayList {
 
         int element = list.get(2);
         System.out.println(element);
+        list.remove(2);
     }
 }
